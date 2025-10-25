@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gym Management App - Manage Your Gym From Your Phone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            box-sizing: border-box;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .feature-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.8s ease-in;
+        }
+        #play_store_logo{
+            cursor: pointer;
+            border-radius: 10px;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="font-sans">
+    <!-- Header -->
+    <header class="gradient-bg text-white">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
+                    <img src="fitrackicon.png" alt="GymApp Pro Logo" class="w-10 h-10">
+                    
+                </div>
+                <span class="text-xl font-bold">Fittrack Management</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#features" class="hover:text-blue-200 transition-colors">Features</a>
+                <a href="#benefits" class="hover:text-blue-200 transition-colors">Benefits</a>
+                <a href="#contact" class="hover:text-blue-200 transition-colors">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+   <section class="gradient-bg text-white py-20">
+  <div class="container mx-auto px-6">
+    <div class="grid md:grid-cols-3 gap-10 items-center">
+      
+      <!-- Left Image -->
+      <div class="hidden md:block space-y-6 fade-in-left">
+        <div class="rounded-2xl overflow-hidden shadow-2xl">
+          <img src="Membership_Dashabord.jpg" alt="Gym Management Dashboard"
+               class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-500">
+        </div>
+      </div>
+
+      <!-- Center Content -->
+      <div class="text-center fade-in">
+        <h1 class="text-4xl md:text-5xl font-bold mb-6 leading-tight">
+          Manage Your Entire Gym<br>
+          <span class="text-yellow-300">From Your Phone</span>
+        </h1>
+        <p class="text-lg md:text-xl mb-8">
+          Tired of juggling member records, payments, and schedules manually?  
+          Now manage everything with our app — built especially for <span class="text-yellow-300 font-semibold">Gym Owners</span> like you!
+        </p>
+        <button
+          class="bg-yellow-400 text-gray-900 px-8 py-4 rounded-full text-lg font-semibold hover:bg-yellow-300 transition-colors duration-300 shadow-lg">
+                Click Below To Get Started 🚀
+        </button><br><br>
+        <a href="https://play.google.com/store/apps/details?id=com.gpande285.gymmanagementapp3tyber9&pli=1">
+            <img src="Googleplaylogo.png" id="play_store_logo" alt="Download on the App Store" class="mx-auto mb-6 w-48 hover:scale-105 transition-transform duration-300 cursor-pointer">
+        </a>
+        
+      </div>
+
+      <!-- Right Image -->
+      <div class="hidden md:block space-y-6 fade-in-right">
+        <div class="rounded-2xl overflow-hidden shadow-2xl">
+          <img src="Account_Statement.jpg" alt="Gym Management Reports"
+               class="w-full h-auto object-cover transform hover:scale-105 transition-transform duration-500">
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">
+                Everything You Need in One App
+            </h2>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">📋</div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Custom Workout & Diet Plans</h3>
+                    <p class="text-gray-600">Create personalized workout routines and nutrition plans tailored to each member's goals and fitness level.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">📅</div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Smart Scheduling</h3>
+                    <p class="text-gray-600">Schedule personal training sessions and group classes with automated reminders and conflict detection.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">📊</div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Progress Tracking</h3>
+                    <p class="text-gray-600">Monitor member progress with detailed bio stats, measurements, and performance analytics.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">💳</div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Payment Management</h3>
+                    <p class="text-gray-600">Handle memberships, payments, and billing effortlessly with automated invoicing and payment tracking.</p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">📈</div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Monthly Reports</h3>
+                    <p class="text-gray-600">View comprehensive monthly account statements and business analytics at a glance.</p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="feature-card bg-white p-8 rounded-xl shadow-lg">
+                    <div class="text-4xl mb-4">🎬</div>
+                    <h3 class="text-xl font-semibold mb-3 text-gray-800">Animated Workout Library</h3>
+                    <p class="text-gray-600">Access a complete library of animated exercise demonstrations for better training guidance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dashboard Preview -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-6 text-gray-800">Real-Time Dashboard</h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Get a well-structured dashboard to monitor everything in real time. 
+                    See member activity, revenue, and gym performance at a glance.
+                </p>
+            </div>
+            
+            <div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-2xl p-8 max-w-4xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                        <div class="text-3xl font-bold text-blue-600 mb-2">247</div>
+                        <div class="text-gray-600">Active Members</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                        <div class="text-3xl font-bold text-green-600 mb-2">$12,450</div>
+                        <div class="text-gray-600">Monthly Revenue</div>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md text-center">
+                        <div class="text-3xl font-bold text-purple-600 mb-2">89%</div>
+                        <div class="text-gray-600">Member Retention</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Security Section -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-6xl mb-6">🔒</div>
+                <h2 class="text-4xl font-bold mb-6">Backed by Google's Secure Database</h2>
+                <p class="text-xl text-gray-300 mb-8">
+                    Your gym's data is protected by enterprise-level security. 
+                    All member information, payments, and business data are encrypted and stored safely.
+                </p>
+                <div class="flex justify-center items-center space-x-4 text-gray-400">
+                    <span>🛡️ SSL Encrypted</span>
+                    <span>•</span>
+                    <span>☁️ Cloud Backup</span>
+                    <span>•</span>
+                    <span>🔐 GDPR Compliant</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="py-20 bg-blue-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 text-gray-800">
+                Why Gym Owners Choose Our App
+            </h2>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-800">Save 10+ Hours Per Week</h3>
+                                <p class="text-gray-600">Automate repetitive tasks and focus on what matters most - your members.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-800">Increase Revenue by 30%</h3>
+                                <p class="text-gray-600">Better member retention and streamlined operations boost your bottom line.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-800">Improve Member Experience</h3>
+                                <p class="text-gray-600">Professional service delivery that keeps members coming back.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4">
+                            <div class="w-8 h-8 bg-green-500 rounded-full flex items-center justify-center flex-shrink-0 mt-1">
+                                <span class="text-white text-sm">✓</span>
+                            </div>
+                            <div>
+                                <h3 class="font-semibold text-lg text-gray-800">Access Anywhere</h3>
+                                <p class="text-gray-600">Manage your gym from anywhere with our mobile-first design.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-white p-8 rounded-2xl shadow-xl inline-block">
+                        <div class="text-6xl mb-4">📱</div>
+                        <h3 class="text-2xl font-bold text-gray-800 mb-4">Mobile-First Design</h3>
+                        <p class="text-gray-600">Built specifically for gym owners who need to manage on-the-go</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 gradient-bg text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-6">Ready to Transform Your Gym Management?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">
+                Join hundreds of gym owners who have already streamlined their operations and boosted their revenue.
+            </p>
+            <div class="space-y-4 md:space-y-0 md:space-x-4 md:flex md:justify-center">
+                  <a href="https://play.google.com/store/apps/details?id=com.gpande285.gymmanagementapp3tyber9&pli=1">
+                        <img src="Googleplaylogo.png" id="play_store_logo" alt="Download on the App Store" class="mx-auto mb-6 w-48 hover:scale-105 transition-transform duration-300 cursor-pointer">
+                    </a>
+            </div>
+            
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8">
+                <div>
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 bg-yellow-400 rounded-lg flex items-center justify-center">
+                            <img src="fitrackicon.png" alt="GymApp Pro Logo" class="w-8 h-8">
+                        </div>
+                        <span class="text-lg font-bold">Fittrack Management</span>
+                    </div>
+                    <p class="text-gray-400">The complete gym management solution for modern fitness businesses.</p>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#features" class="hover:text-white transition-colors">Features</a></li>
+                        <li><a href="#benefits" class="hover:text-white transition-colors">Benefits</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h4 class="font-semibold mb-4">Contact Us</h4>
+                    <div class="space-y-2 text-gray-400">
+                        <p>📧 clickbeatsale@gmail.com</p>
+                        <p>📞 9370031726</p>
+                        <p>🌐 www.gymapppro.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 GymApp Pro. All rights reserved. Built with ❤️ for gym owners.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add fade-in animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe feature cards for animation
+        document.querySelectorAll('.feature-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Button click handlers
+        document.querySelectorAll('button').forEach(button => {
+            button.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                if (this.textContent.includes('Start Free Trial')) {
+                    // Create success message
+                    const message = document.createElement('div');
+                    message.className = 'fixed top-4 right-4 bg-green-500 text-white px-6 py-3 rounded-lg shadow-lg z-50';
+                    message.textContent = '🎉 Free trial started! Check your email for setup instructions.';
+                    document.body.appendChild(message);
+                    
+                    setTimeout(() => {
+                        message.remove();
+                    }, 4000);
+                } else if (this.textContent.includes('Schedule Demo')) {
+                    // Create demo confirmation
+                    const message = document.createElement('div');
+                    message.className = 'fixed top-4 right-4 bg-blue-500 text-white px-6 py-3 rounded-lg shadow-lg z-50';
+                    message.textContent = '📅 Demo scheduled! Our team will contact you within 24 hours.';
+                    document.body.appendChild(message);
+                    
+                    setTimeout(() => {
+                        message.remove();
+                    }, 4000);
+                } else {
+                    // Generic success message
+                    const message = document.createElement('div');
+                    message.className = 'fixed top-4 right-4 bg-purple-500 text-white px-6 py-3 rounded-lg shadow-lg z-50';
+                    message.textContent = '✨ Thanks for your interest! We\'ll be in touch soon.';
+                    document.body.appendChild(message);
+                    
+                    setTimeout(() => {
+                        message.remove();
+                    }, 4000);
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'9942cfc5d5693226',t:'MTc2MTQwNjgxOC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
